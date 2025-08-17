@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Acme Steel Rods</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+
+        header {
+            background-color: #4682B4;
+            color: white;
+            padding: 1rem 0;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        .logo-container {
+            display: flex;
+            align-items: center;
+        }
+
+        .logo {
+            width: 150px;
+            height: auto;
+            margin-right: 1rem;
+        }
+
+        .company-name {
+            font-size: 2rem;
+            font-weight: bold;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+
+        nav ul li {
+            margin-left: 2rem;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #D3D3D3;
+        }
+
+        section {
+            padding: 4rem 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .about-section {
+            display: flex;
+            align-items: center;
+            gap: 2rem;
+            background-color: #f9f9f9;
+        }
+
+        .about-content {
+            flex: 1;
+        }
+
+        .about-image {
+            flex: 1;
+            max-width: 400px;
+            height: auto;
+        }
+
+        h1, h2 {
+            color: #4682B4;
+            margin-bottom: 1rem;
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        p {
+            margin-bottom: 1rem;
+        }
+
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .product-card {
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            padding: 1.5rem;
+            text-align: center;
+            transition: transform 0.3s;
+        }
+
+        .product-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .product-image {
+            width: 100px;
+            height: 100px;
+            margin: 0 auto 1rem;
+            display: block;
+        }
+
+        .product-title {
+            font-size: 1.3rem;
+            margin-bottom: 0.5rem;
+            color: #4682B4;
+        }
+
+        .contact-form {
+            background: #f9f9f9;
+            padding: 2rem;
+            border-radius: 8px;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 500;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 0.75rem;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            font-family: inherit;
+            font-size: 1rem;
+        }
+
+        textarea {
+            height: 150px;
+            resize: vertical;
+        }
+
+        button {
+            background-color: #4682B4;
+            color: white;
+            padding: 0.75rem 2rem;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 1rem;
+            font-weight: 500;
+            transition: background-color 0.3s;
+        }
+
+        button:hover {
+            background-color: #3a6d9c;
+        }
+
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 2rem;
+            margin-top: 2rem;
+        }
+
+        @media (max-width: 768px) {
+            .header-container {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            nav ul {
+                margin-top: 1rem;
+            }
+
+            nav ul li {
+                margin: 0 1rem;
+            }
+
+            .about-section {
+                flex-direction: column;
+            }
+
+            .about-image {
+                max-width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <div class="logo-container">
+                <img src="https://via.placeholder.com/150" alt="Acme Steel Rods Logo" class="logo">
+                <div class="company-name">Acme Steel Rods</div>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#products">Products</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="about" class="about-section">
+        <div class="about-content">
+            <h1>About Us</h1>
+            <p>Founded in 1985, Acme Steel Rods has been a trusted name in the steel manufacturing industry for over three decades. Our company is committed to delivering high-quality steel rods that meet the diverse needs of construction, manufacturing, and infrastructure projects.</p>
+            <p>Our mission is to provide superior steel products through innovative manufacturing processes, rigorous quality control, and exceptional customer service. We take pride in our state-of-the-art facilities and skilled workforce that ensure every product meets international standards.</p>
+            <p>At Acme Steel Rods, we believe in building not just structures, but long-term relationships with our clients based on trust, reliability, and excellence.</p>
+        </div>
+        <img src="https://via.placeholder.com/400x300" alt="Steel manufacturing facility" class="about-image">
+    </section>
+
+    <section id="products">
+        <h2>Our Products</h2>
+        <div class="products-grid">
+            <div class="product-card">
+                <img src="https://via.placeholder.com/100x100" alt="Mild Steel Rods" class="product-image">
+                <h3 class="product-title">Mild Steel Rods</h3>
+                <p>Our mild steel rods are ideal for general construction purposes. They offer excellent weldability, machinability, and ductility, making them perfect for structural applications where moderate strength is required.</p>
+            </div>
+            <div class="product-card">
+                <img src="https://via.placeholder.com/100x100" alt="High Strength Deformed Bars" class="product-image">
+                <h3 class="product-title">High Strength Deformed Bars</h3>
+                <p>Engineered for high-stress applications, our deformed bars provide superior bonding with concrete. These bars are used in reinforced concrete structures where enhanced tensile strength is crucial.</p>
+            </div>
+            <div class="product-card">
+                <img src="https://via.placeholder.com/100x100" alt="Cold Rolled Steel Rods" class="product-image">
+                <h3 class="product-title">Cold Rolled Steel Rods</h3>
+                <p>Our cold rolled steel rods offer precise dimensions and improved surface finish. These rods are perfect for applications requiring tight tolerances and enhanced mechanical properties.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <form class="contact-form">
+            <div class="form-group">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" required>
+            </div>
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+            <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone">
+            </div>
+            <div class="form-group">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" required></textarea>
+            </div>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2023 Acme Steel Rods. All rights reserved.</p>
+        <p>123 Industrial Avenue, Steel City, SC 12345</p>
+    </footer>
+</body>
+</html>
